@@ -958,5 +958,15 @@
     "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
     "processed_at": "2026-12-04T00:53:02.874574",
     "status": "published"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+    "processed_at": "2026-12-05T07:23:34.228413",
+    "status": "skipped"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+    "processed_at": "2026-12-05T07:23:39.160337",
+    "status": "published"
   }
 ]
