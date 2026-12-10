@@ -988,5 +988,10 @@
     "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
     "processed_at": "2026-12-09T10:59:45.497052",
     "status": "published"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
+    "processed_at": "2026-12-10T14:13:48.326947",
+    "status": "published"
   }
 ]
