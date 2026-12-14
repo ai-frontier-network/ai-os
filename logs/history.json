@@ -1013,5 +1013,20 @@
     "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
     "processed_at": "2026-12-13T13:05:33.354006",
     "status": "published"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
+    "processed_at": "2026-12-14T13:47:28.185932",
+    "status": "skipped"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html",
+    "processed_at": "2026-12-14T13:47:28.185945",
+    "status": "skipped"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+    "processed_at": "2026-12-14T13:47:31.864956",
+    "status": "published"
   }
 ]
