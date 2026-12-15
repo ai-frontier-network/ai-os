@@ -1028,5 +1028,10 @@
     "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
     "processed_at": "2026-12-14T13:47:31.864956",
     "status": "published"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
+    "processed_at": "2026-12-15T19:22:28.989164",
+    "status": "published"
   }
 ]
